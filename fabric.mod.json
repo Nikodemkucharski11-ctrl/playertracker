@@ -1,0 +1,6 @@
+{
+ "schemaVersion":1,"id":"playertracker","version":"1.1.0","name":"Player Tracker RTP Filter",
+ "description":"Client-side player HUD with a distance filter.",
+ "environment":"client","entrypoints":{"client":["com.example.playertracker.PlayerTrackerClient"]},
+ "depends":{"fabricloader":">=0.16.0","minecraft":"1.21.4","java":">=21","fabric-api":"*"}
+}
